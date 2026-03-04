@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML id="channel">
+	<DEFAULTCHANNELNAME name="Trinity Gunz Channel"/>
+	<DEFAULTRULENAME name="elite"/>
+
+
+	<CHANNEL name="Trinity Gunz Channel" maxplayers="500" rule="elite" levelmin='0' levelmax='99'/>
+
+	<CHANNEL name="Questing Channel" maxplayers="200" rule="elite" levelmin='0'/>
+
+	<CHANNEL name="Event Channel" maxplayers="50" rule="elite" levelmin='0'/>
+
+	<CHANNEL name="Trivia Channel" maxplayers="50" rule="elite" levelmin='0'/>
+
+
+</XML>

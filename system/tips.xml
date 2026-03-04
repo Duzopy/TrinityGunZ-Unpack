@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+
+<!-- Category
+	default = 0 
+	0 - ??
+	1 - ???
+	2 - ??
+	3 - ???
+	4 - ???
+	5 - ??
+	6 - ??
+	7 - ??
+
+	MSG??? id? ??? ???? ??? ??? ??? ?????.
+-->
+
+<!-- ?? -->
+<TIPS category="0">
+	<!-- STATIC TIPS -->
+	<MSG>CAN I HAS CHEEZEBURGER?</MSG>
+	<MSG>You can view a replay by double clicking the replay files located in .../My Documents/Trinity/Replay.</MSG>
+	<MSG>Press the F11 key to start recording a replay file. Press F11 again to stop recording.</MSG>
+	<MSG>You can view a replay file by selecting "Replay" in the Main Lobby.</MSG>
+	<MSG>Screenshots are saved in .../My Documents/Gunz/Screenshots.</MSG>
+	<MSG>Post on the forums with any ideas you may have to improve our server. Do not spam them!</MSG>
+	<MSG>Press the F12 key to take a screenshot.</MSG>
+	<MSG>Tell your friends about Trinity GunZ. Together you can make a Clan.</MSG>
+	<MSG>All premium items can be shared through the "Storage" with every character on the same account.</MSG>
+	<MSG>Do you use a router? Try port forwarding to experience optimized network play.</MSG>
+	<MSG>Got bugs? Report them to http://trinityent.org</MSG>
+	<MSG>Is GunZ running slow on your computer? Use the optimization feature in the Options menu.</MSG>
+	<MSG>You can use the "Play Now" function to quickly join a game.</MSG>
+	<MSG>Never give your password to anyone. The administrator will never ask you for your password.</MSG>
+	<MSG>The premium items bought in the item shop will appear in your "Storage".</MSG>
+	<MSG>Pie > Cake. Don't let anyone tell you otherwise.</MSG>
+	<MSG>Use training mode to practice your skills without losing experience points.</MSG>
+	<MSG>Use the chat command '/r' to quickly reply to a whisper.</MSG>
+	<MSG>You can report online hackers by joining the help chatroom. Type /chatjoin help to speak to a GM.</MSG>
+
+
+	<!-- GM Message -->
+	<MSG>Any Game ID that may offend others will be restricted.</MSG>
+	<MSG>Anyone who offends others inside a game will be subject to punishment by the operating team.</MSG>
+
+	<!-- ?? ?? -->
+	<MSG>If you successfully defend yourself against a melee attack, you have a chance to perform a Massive Strike right away!</MSG>
+	<MSG>Press the Ctrl key+any Number while in observer mode to assign a number to a player.</MSG>
+
+	<!-- ??? ?? -->
+	<MSG>Contact a GM with any problems you may be having by typing /chatjoin help.</MSG>
+	<MSG>In a Clan War you will receive 1.5 times the Exp. There is no loss of Exp. resulting from the level difference.</MSG>
+</TIPS>    
+
+<!-- ??? -->
+<TIPS category="4">
+	<MSG id="1">For stable latency, please select a server which  accurately reflects your geographical location.</MSG>
+</TIPS>
+
+</XML>
